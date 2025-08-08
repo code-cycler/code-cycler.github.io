@@ -1,0 +1,43 @@
+/* 表单容器样式 */
+form {
+  max-width: 800px; /* 与 content-container 宽度匹配 */
+  margin: 2rem auto; /* 居中表单 */
+  padding: 2rem; /* 与 --content-padding 一致 */
+  background: rgba(255,255,255,0.9); /* 半透明白色 */
+  border-radius: 12px; /* 比基础更圆 */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15); /* 深度阴影 */
+}
+
+/* 标签样式 */
+label {
+  display: block; /* 确保标签在自己的行上 */
+  margin-bottom: 0.5rem; /* 标签和输入框之间的空间 */
+  font-weight: 600; /* 粗体标签以提高可读性 */
+}
+
+/* 输入字段样式 */
+input, select, textarea {
+  width: 100%; /* 容器的全宽 */
+  padding: 0.5rem; /* 舒适的内边距 */
+  margin-bottom: 1rem; /* 字段之间的空间 */
+  border: 1px solid #ddd; /* 细边框 */
+  border-radius: 4px; /* 与 --radius-base 一致 */
+}
+
+/* 按钮样式 */
+button {
+  background-color: var(--primary-color); /* 使用主色调变量 */
+  color: white;
+  padding: 0.5rem 1rem; /* 舒适的内边距 */
+  border: none;
+  border-radius: 4px; /* 与 --radius-base 一致 */
+  cursor: pointer; /* 表示可点击 */
+}
+
+/* 表单头部样式 */
+header {
+  background: var(--primary-color); /* 使用主色调变量 */
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}

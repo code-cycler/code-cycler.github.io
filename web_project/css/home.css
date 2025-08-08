@@ -1,0 +1,40 @@
+/* 头部样式 */
+header {
+    background: var(--primary-color); /* 使用主色调变量 */
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+/* 标题样式 */
+h2 {
+    background: var(--secondary-color); /* 使用次色调变量 */
+    color: var(--h-color); /* 使用标题颜色变量 */
+    padding: 1rem;
+}
+
+/* 文章卡片样式 */
+article {
+    background: white;
+    border-radius: 8px; /* 与 --radius-base 一致 */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* 细微阴影 */
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* 平滑悬停效果 */
+}
+
+/* 文章悬停效果 */
+article:hover {
+    transform: translateY(-5px); /* 悬停时稍微提升卡片 */
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15); /* 悬停时增强阴影 */
+}
+
+/* 内容包装布局 */
+.content-wrapper section {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem; /* 项目之间的一致间距 */
+    max-width: 800px; /* 与 content-container 宽度匹配 */
+    margin: 0 auto; /* 居中部分 */
+    padding: 2rem 1rem; /* 响应式内边距 */
+}

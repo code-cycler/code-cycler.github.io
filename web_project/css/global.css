@@ -1,0 +1,71 @@
+/* 全局重置和基础样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* 确保内边距和边框包含在元素的总宽度和高度中 */
+}
+
+/* Sidebar Navigation */
+.sidebar-nav {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 180px;
+  height: 100vh; /* Full viewport height */
+  background: var(--primary-color); /* Uses CSS variable for primary color */
+  padding: 1rem;
+  z-index: 1000; /* Ensures sidebar stays above other content */
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+}
+
+/* Toggle Button (Hidden by Default) */
+#toggleSidebar {
+  display: none;
+}
+
+/* Sidebar List Styling */
+.sidebar-nav ul {
+  list-style: none;
+  padding-top: 2rem; /* Adds space above the list */
+}
+
+.sidebar-nav li {
+  margin: 0;
+  padding: 1rem 0; /* Vertical padding for list items */
+}
+
+/* Sidebar Links */
+.sidebar-nav a {
+  display: block;
+  height: 100%;
+  padding: 0.5rem 1rem;
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  border-radius: 4px;
+  transition: background 0.3s ease; /* Smooth hover effect */
+}
+
+.sidebar-nav a:hover {
+  background: rgba(255,255,255,0.2); /* Light overlay on hover */
+}
+
+/* Main Content Container */
+.content-container {
+  max-width: 800px; /* Limits width for readability */
+  margin: var(--content-padding) auto; /* Centers container */
+  padding: var(--content-padding);
+  background: rgba(255,255,255,0.9); /* Semi-transparent white */
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15); /* Shadow for depth */
+}
+
+/* Page Header and General Content Blocks */
+.page-header,
+body > * {
+  background: rgba(255,255,255,0.7); /* Semi-transparent background */
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Subtle shadow */
+}
