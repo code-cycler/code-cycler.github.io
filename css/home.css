@@ -11,6 +11,7 @@ h2 {
     background: var(--secondary-color); /* 使用次色调变量 */
     color: var(--h-color); /* 使用标题颜色变量 */
     padding: 1rem;
+    border-radius: 8px; /* 添加圆角处理 */
 }
 
 /* 文章卡片样式 */

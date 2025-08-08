@@ -21,6 +21,7 @@ h2 {
   background: var(--secondary-color);
   color: var(--h-color);
   padding: 1rem;
+  border-radius: var(--radius-base); /* 添加圆角处理 */
 }
 
 /* Paragraph Styles */
