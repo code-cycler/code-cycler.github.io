@@ -1,0 +1,19 @@
+{
+  "name": "67 · 2026→2027 跨年肢体互动",
+  "short_name": "67 跨年",
+  "description": "前置摄像头左右手识别，举手贴 6/7，跨年上下交替挥舞触发满屏 67 雪花与 2027 烟花。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07070c",
+  "theme_color": "#07070c",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
